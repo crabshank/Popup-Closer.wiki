@@ -1,0 +1,1 @@
+N.B. Due to issues with manifest v3, you should manually reload this extension in `chrome://extensions/` after starting Chrome.
